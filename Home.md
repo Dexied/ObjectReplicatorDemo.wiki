@@ -193,5 +193,31 @@ Now, as an example, we will create a simple inventory system.
 
 2. Press buttons **``1``**, **``2``**, **``3``** to check that items are being added and everything is replicating correctly!
 
+<img width="393" height="272" alt="image" src="https://github.com/user-attachments/assets/bbee56c9-732b-4ea8-8be1-fc1f6cd08b44" />
+
+
 <img width="1919" height="1028" alt="image" src="https://github.com/user-attachments/assets/48dbde07-8b68-47b9-81ec-c2441fb9b2e4" />
+
+**``Everything works!``**
+
+***
+***
+
+# Additionally
+
+1. All functions for adding and removing items from a container can be found here.
+
+<img width="717" height="503" alt="image" src="https://github.com/user-attachments/assets/33a38681-e5c3-4f5f-ae40-77ef9fa7fc64" />
+
+***
+
+2. Initialization of an object must occur before adding it to a container, since after adding it to a container, this object will be duplicated and the reference to it will change.
+
+<img width="1166" height="358" alt="image" src="https://github.com/user-attachments/assets/4ef39f9c-26be-46ad-aa1a-9833436453a3" />
+
+***
+
+3. You can get the correct reference to the object after adding it to the container like this:
+
+<img width="1000" height="389" alt="image" src="https://github.com/user-attachments/assets/3025b03b-3156-4359-8e4c-b699498cecb8" />
 
