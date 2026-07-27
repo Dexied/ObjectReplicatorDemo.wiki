@@ -153,7 +153,7 @@ Now, as an example, we will create a simple inventory system.
 
 ***
 
-3. Add the BP_ItemBase variable to W_Item and read data from it on EventConstruct. Also enable ExposeOnSpawn and InstanceEditable in the BP_ItemBase variable settings.
+3. Add the **``BP_ItemBase``** variable to W_Item and read data from it on **``EventConstruct``**. Also enable **``ExposeOnSpawn``** and **``InstanceEditable``** in the **``BP_ItemBase``** variable settings.
 
 <img width="506" height="1002" alt="image" src="https://github.com/user-attachments/assets/b4315984-5620-4740-a1bd-2b790b10062b" />
 
@@ -161,3 +161,22 @@ Now, as an example, we will create a simple inventory system.
 <img width="1600" height="839" alt="image" src="https://github.com/user-attachments/assets/eed6be0c-d1c1-436e-a932-bf9df131a6dd" />
 
 
+***
+
+4. Open the **``W_PlayerHUD``** widget and add the **``VerticalBox``** there.
+
+<img width="735" height="830" alt="image" src="https://github.com/user-attachments/assets/0f2ec7b9-751a-47e3-90b7-c87959f28b7f" />
+
+***
+
+5. Open the **``Graph``** in this widget and bind to the **``ReplicatedObjectContainer``** component
+
+<img width="1638" height="984" alt="image" src="https://github.com/user-attachments/assets/062fdf5e-7573-455f-94da-ff35966883eb" />
+
+***
+
+6. All that's left is to create the W_PlayerHUD inside our character after initialization. Open your Character. Create a widget after Possessed event. The widget must be created on the client side.
+
+<img width="1034" height="623" alt="image" src="https://github.com/user-attachments/assets/5efa5016-4770-468a-b3f3-a01879e2bfaa" />
+
+***
