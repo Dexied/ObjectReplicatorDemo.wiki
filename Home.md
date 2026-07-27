@@ -15,6 +15,7 @@ Welcome to the ObjectReplicatorDemo wiki!
 
 
 ***
+***
 
 
 # Introduction
@@ -26,3 +27,79 @@ The plugin consists of an object and a component:
 
 * **``ReplicatedObjectContainer``** - This is a component that contains an array of replicated objects. This component already has a set of functions for working with an array, with automatic registration of objects for replication.
 
+
+***
+
+You can use a replicated object for different systems, for example, to create inventory or various effects (buffs, debuffs).
+
+***
+***
+
+# Example
+
+Now, as an example, we will create a simple inventory system.
+
+***
+
+1. Create a new blueprint that inherits from ReplicatedObject. I'll call it **``BP_ItemBase``**
+
+<img width="624" height="630" alt="image" src="https://github.com/user-attachments/assets/c500fa4a-1a7a-41aa-ab1a-a20d8878615b" />
+
+***
+
+2. Open this blueprint and add two variables **``ItemName``** and **``ItemCount``**
+
+<img width="379" height="418" alt="image" src="https://github.com/user-attachments/assets/4e71448e-0070-4d1e-a844-d58c824b99b5" />
+
+***
+
+3. Make the **``ItemCount``** variable replicated as RepNotify
+
+<img width="485" height="726" alt="image" src="https://github.com/user-attachments/assets/6615f4e2-2086-419e-8778-9fc686954935" />
+
+***
+
+4. Add the **``OnItemCountUpdated``** delegate
+
+<img width="373" height="449" alt="image" src="https://github.com/user-attachments/assets/a12d5722-fc3f-4a0b-943f-6d26dcb78a72" />
+
+<img width="462" height="616" alt="image" src="https://github.com/user-attachments/assets/764751a9-1bbc-4c55-a97b-cdc0f0434184" />
+
+***
+
+5. Convert the **``OnRep_ItemCount``** function to an Event and call this delegate there.
+
+<img width="533" height="588" alt="image" src="https://github.com/user-attachments/assets/b9df004f-d41d-4598-8702-002562c22da8" />
+
+<img width="1152" height="890" alt="image" src="https://github.com/user-attachments/assets/08e960fc-7381-4741-9c4a-8db78b05984a" />
+
+***
+
+6. For convenience, add several functions to change the **``ItemCount``** variable.
+
+<img width="881" height="461" alt="image" src="https://github.com/user-attachments/assets/9ddf5b8d-bf3b-4681-9d1f-568fdb562aee" />
+
+<img width="1241" height="819" alt="image" src="https://github.com/user-attachments/assets/d987de10-6a6b-4a16-b6fe-4619bbdaac83" />
+
+
+***
+
+7. Also add the **``ItemTexture``** variable!
+
+<img width="558" height="575" alt="image" src="https://github.com/user-attachments/assets/64c39376-c9fb-40ff-a8fd-f8678743dfa8" />
+
+***
+
+8. Create two child blueprints from **``BP_ItemBase``**. I'll call them **``BP_AppleItem``** and **``BP_WoodItem``**
+
+<img width="430" height="758" alt="image" src="https://github.com/user-attachments/assets/6a1808ba-3190-4279-a7bb-8f9d357abab9" />
+
+<img width="663" height="354" alt="image" src="https://github.com/user-attachments/assets/d3589b4b-30b5-496a-8c29-301ae703c3fd" />
+
+***
+
+9. Open these blueprints and set some values ​​there
+
+<img width="1464" height="830" alt="image" src="https://github.com/user-attachments/assets/27f62536-521c-4983-9a66-0a7434c973f8" />
+
+<img width="1224" height="644" alt="image" src="https://github.com/user-attachments/assets/2d53c371-fdbe-41e0-9340-cb7fdeade7a7" />
