@@ -120,7 +120,8 @@ Now, as an example, we will create a simple inventory system.
 
 <img width="564" height="610" alt="image" src="https://github.com/user-attachments/assets/5c5dff6c-a5f6-40ee-8eb1-8619400c6ddf" />
 
-<img width="1180" height="747" alt="image" src="https://github.com/user-attachments/assets/380984a5-ec4d-4935-a2c0-4239c24b7975" />
+<img width="1439" height="753" alt="image" src="https://github.com/user-attachments/assets/4247873a-3898-4102-8d8f-8317d7d57c72" />
+
 
 ***
 ***
