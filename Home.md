@@ -134,12 +134,12 @@ Now, as an example, we will create a simple inventory system.
 
 2. Open B_Item. Add widget components in the following order.
 
-> Border
->> HorizontalBox
->>> SizeBox
->>>> Image (ItemTexture)
->>> Text (ItemName)
->>> Text (ItemCount)
+* Border
+** HorizontalBox
+*** SizeBox
+**** Image (ItemTexture)
+*** Text (ItemName)
+*** Text (ItemCount)
 
 <img width="304" height="187" alt="image" src="https://github.com/user-attachments/assets/9358809b-179e-4c57-a947-d4a470e199ab" />
 
