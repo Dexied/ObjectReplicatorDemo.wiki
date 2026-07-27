@@ -1,4 +1,4 @@
-Welcome to the ObjectReplicatorDemo wiki!
+Welcome to the ObjectReplicatorDemo wiki! If the images are not displayed correctly, open them in a new tab!
 
 ***
 ***
