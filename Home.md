@@ -181,3 +181,17 @@ Now, as an example, we will create a simple inventory system.
 <img width="1034" height="623" alt="image" src="https://github.com/user-attachments/assets/5efa5016-4770-468a-b3f3-a01879e2bfaa" />
 
 ***
+***
+
+## Testing
+
+1. Run in **``PlayAsClient``** mode
+
+<img width="1070" height="593" alt="image" src="https://github.com/user-attachments/assets/4202c084-7fb0-44ef-979a-0a0075b81a7f" />
+
+***
+
+2. Press buttons **``1``**, **``2``**, **``3``** to check that items are being added and everything is replicating correctly!
+
+<img width="1919" height="1028" alt="image" src="https://github.com/user-attachments/assets/48dbde07-8b68-47b9-81ec-c2441fb9b2e4" />
+
