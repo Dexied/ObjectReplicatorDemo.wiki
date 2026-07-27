@@ -5,6 +5,14 @@ Welcome to the ObjectReplicatorDemo wiki!
 
 # Installing the plugin
 
+1. Download the ObjectReplicator plugin in FAB and then enable it in your project.
+
+<img width="649" height="445" alt="image" src="https://github.com/user-attachments/assets/33bd2786-043b-4f04-9066-9a36ba4ba164" />
+
+<img width="1188" height="650" alt="image" src="https://github.com/user-attachments/assets/2714c141-4399-45c0-9b93-2d6ee1320196" />
+
+2. If you downloaded the plugin from another source, place it in your project folder. The plugin path will look like this: **``YourProject/Plugins/ObjectReplicator``**
+
 
 ***
 
