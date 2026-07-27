@@ -131,6 +131,7 @@ Now, as an example, we will create a simple inventory system.
 
 <img width="536" height="310" alt="image" src="https://github.com/user-attachments/assets/3cfc1c6c-7695-4890-bd47-a90545042ecf" />
 
+***
 
 2. Open B_Item. Add widget components in the following order.
 
@@ -149,3 +150,14 @@ Now, as an example, we will create a simple inventory system.
 <img width="304" height="187" alt="image" src="https://github.com/user-attachments/assets/9358809b-179e-4c57-a947-d4a470e199ab" />
 
 <img width="935" height="936" alt="image" src="https://github.com/user-attachments/assets/939d1e87-bf4a-49a1-b7d7-0e20ab79419a" />
+
+***
+
+3. Add the BP_ItemBase variable to W_Item and read data from it on EventConstruct. Also enable ExposeOnSpawn and InstanceEditable in the BP_ItemBase variable settings.
+
+<img width="506" height="1002" alt="image" src="https://github.com/user-attachments/assets/b4315984-5620-4740-a1bd-2b790b10062b" />
+
+
+<img width="1600" height="839" alt="image" src="https://github.com/user-attachments/assets/eed6be0c-d1c1-436e-a932-bf9df131a6dd" />
+
+
