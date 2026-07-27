@@ -121,3 +121,26 @@ Now, as an example, we will create a simple inventory system.
 <img width="564" height="610" alt="image" src="https://github.com/user-attachments/assets/5c5dff6c-a5f6-40ee-8eb1-8619400c6ddf" />
 
 <img width="1180" height="747" alt="image" src="https://github.com/user-attachments/assets/380984a5-ec4d-4935-a2c0-4239c24b7975" />
+
+***
+***
+
+## Create widgets
+
+1. Create two widgets, name them: **``W_Item``**, **``W_PlayerHUD``**
+
+<img width="536" height="310" alt="image" src="https://github.com/user-attachments/assets/3cfc1c6c-7695-4890-bd47-a90545042ecf" />
+
+
+2. Open B_Item. Add widget components in the following order.
+
+> Border
+>> HorizontalBox
+>>> SizeBox
+>>>> Image (ItemTexture)
+>>> Text (ItemName)
+>>> Text (ItemCount)
+
+<img width="304" height="187" alt="image" src="https://github.com/user-attachments/assets/9358809b-179e-4c57-a947-d4a470e199ab" />
+
+<img width="935" height="936" alt="image" src="https://github.com/user-attachments/assets/939d1e87-bf4a-49a1-b7d7-0e20ab79419a" />
