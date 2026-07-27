@@ -103,3 +103,21 @@ Now, as an example, we will create a simple inventory system.
 <img width="1464" height="830" alt="image" src="https://github.com/user-attachments/assets/27f62536-521c-4983-9a66-0a7434c973f8" />
 
 <img width="1224" height="644" alt="image" src="https://github.com/user-attachments/assets/2d53c371-fdbe-41e0-9340-cb7fdeade7a7" />
+
+
+***
+***
+
+## Adding a **``ReplicatedObjectContainer``** omponent to your character.
+
+1. Open your character and add a **``ReplicatedObjectContainer`` component to it
+
+<img width="356" height="377" alt="image" src="https://github.com/user-attachments/assets/6ef99c64-03b4-47a5-a880-8df9dd43c04c" />
+
+***
+
+2. Add some test functions inside your character
+
+<img width="564" height="610" alt="image" src="https://github.com/user-attachments/assets/5c5dff6c-a5f6-40ee-8eb1-8619400c6ddf" />
+
+<img width="1180" height="747" alt="image" src="https://github.com/user-attachments/assets/380984a5-ec4d-4935-a2c0-4239c24b7975" />
